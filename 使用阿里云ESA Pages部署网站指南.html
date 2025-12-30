@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>手把手教你用 AI 生成网页，并通过阿里云 ESA Pages 免费部署上线</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .step-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid #3b82f6;
+        }
+        .step-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .copy-button {
+            transition: all 0.2s ease;
+        }
+        .copy-button:hover {
+            background-color: #1e40af;
+            transform: scale(1.05);
+        }
+        .highlight-text {
+            background: linear-gradient(120deg, #bfdbfe 0%, #dbeafe 100%);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .friendly-icon {
+            color: #3b82f6;
+            font-size: 1.2rem;
+        }
+        .reward-card {
+            background: linear-gradient(135deg, #fffbeb 0%, #f0fdf4 100%);
+            border-left: 4px solid #f59e0b;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">手把手教你用 AI 生成网页，并通过阿里云 ESA Pages 免费部署上线</h1>
+            <p class="text-xl text-blue-100">零基础也能学会！AI + 免费部署 = 你的第一个网站</p>
+            <div class="mt-6 inline-block bg-white text-blue-600 px-4 py-2 rounded-full font-semibold">
+                <i class="fas fa-star mr-2"></i>完全免费 · 10分钟上手 · 像发朋友圈一样简单
+            </div>
+        </div>
+    </header>
+
+    <!-- Introduction -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-12">
+                <div class="inline-block bg-green-100 text-green-800 px-4 py-2 rounded-full mb-4">
+                    <i class="fas fa-hand-holding-heart mr-2"></i>新手友好 · 无需任何技术背景
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">为什么你能做到？</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    别担心！这个教程就像朋友在你身边一步一步教你操作。
+                    我们会用免费的 AI 工具帮你写代码，用最简单的方式把网站发布到网上。
+                    即使你从来没碰过代码，也能在 10 分钟内拥有自己的网站！
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="text-center p-6 bg-blue-50 rounded-xl">
+                    <div class="text-4xl mb-4">🤖</div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">AI 写代码</h3>
+                    <p class="text-gray-600">告诉 AI 你想要什么网页，它帮你生成完整代码</p>
+                </div>
+                <div class="text-center p-6 bg-green-50 rounded-xl">
+                    <div class="text-4xl mb-4">📁</div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">上传代码</h3>
+                    <p class="text-gray-600">把 AI 生成的代码保存到 GitHub，就像保存照片一样简单</p>
+                </div>
+                <div class="text-center p-6 bg-purple-50 rounded-xl">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">一键发布</h3>
+                    <p class="text-gray-600">在阿里云点几下鼠标，网站就上线了！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">四步走，轻松搞定！</h2>
+
+            <!-- Step 1: AI 生成网页 -->
+            <div class="step-card bg-white rounded-xl p-8 mb-8 shadow-lg">
+                <div class="flex items-start mb-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                        <span class="text-2xl font-bold text-blue-600">1</span>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">用 AI 生成你的个人介绍网页</h3>
+                        <p class="text-gray-600">就像和朋友聊天一样，告诉 AI 你想要什么</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-mouse-pointer friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">打开 AI 工具网站</h4>
+                            <p class="text-gray-600 mb-3">
+                                推荐使用这些免费的 AI 工具（点链接直接打开）：
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://qwen.ai" target="_blank" class="bg-blue-100 hover:bg-blue-200 text-blue-700 px-3 py-2 rounded-lg transition-colors">
+                                    <i class="fab fa-google mr-2"></i>通义千问 Qwen
+                                </a>
+                                <a href="https://gemini.google.com" target="_blank" class="bg-red-100 hover:bg-red-200 text-red-700 px-3 py-2 rounded-lg transition-colors">
+                                    <i class="fab fa-google mr-2"></i>Gemini
+                                </a>
+                                <a href="https://www.qoder.ai" target="_blank" class="bg-purple-100 hover:bg-purple-200 text-purple-700 px-3 py-2 rounded-lg transition-colors">
+                                    <i class="fas fa-robot mr-2"></i>Qoder
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-comment friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">输入提示词</h4>
+                            <p class="text-gray-600 mb-3">
+                                在 AI 的对话框里粘贴这段话（点击复制按钮）：
+                            </p>
+                            <div class="bg-gray-800 text-green-400 p-4 rounded-lg font-mono text-sm relative">
+                                <button class="copy-button absolute top-2 right-2 bg-blue-600 text-white px-3 py-1 rounded text-xs hover:bg-blue-700" onclick="copyToClipboard('请帮我创建一个简单的个人介绍网页，包含：我的名字、一句话介绍、喜欢的颜色主题是蓝色。要求：代码完整，只有一个HTML文件，不要用外部链接，直接在HTML里写CSS样式。')">
+                                    <i class="fas fa-copy mr-1"></i>复制
+                                </button>
+                                <div class="overflow-x-auto">
+                                    请帮我创建一个简单的个人介绍网页，包含：我的名字、一句话介绍、喜欢的颜色主题是蓝色。要求：代码完整，只有一个HTML文件，不要用外部链接，直接在HTML里写CSS样式。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-file-code friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">获取 HTML 代码</h4>
+                            <p class="text-gray-600 mb-3">
+                                AI 会给你一段完整的 HTML 代码，看起来像这样：
+                            </p>
+                            <div class="bg-gray-100 border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                                <div class="text-gray-500 mb-2">📄 HTML 代码示例</div>
+                                <div class="text-sm bg-white p-4 rounded border overflow-x-auto max-h-32">
+                                    &lt;!DOCTYPE html&gt;<br>
+                                    &lt;html&gt;<br>
+                                    &lt;head&gt;<br>
+                                    &nbsp;&nbsp;&lt;title&gt;我的个人介绍&lt;/title&gt;<br>
+                                    &nbsp;&nbsp;&lt;style&gt;<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;body { background: blue; color: white; }<br>
+                                    &nbsp;&nbsp;&lt;/style&gt;<br>
+                                    &lt;/head&gt;<br>
+                                    &lt;body&gt;<br>
+                                    &nbsp;&nbsp;&lt;h1&gt;张三&lt;/h1&gt;<br>
+                                    &nbsp;&nbsp;&lt;p&gt;热爱编程的新手&lt;/p&gt;<br>
+                                    &lt;/body&gt;<br>
+                                    &lt;/html&gt;
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2: 上传到 GitHub -->
+            <div class="step-card bg-white rounded-xl p-8 mb-8 shadow-lg">
+                <div class="flex items-start mb-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                        <span class="text-2xl font-bold text-green-600">2</span>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">注册 GitHub 并上传代码</h3>
+                        <p class="text-gray-600">GitHub 就像你的代码云盘，免费又安全</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-user-plus friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">注册 GitHub 账号</h4>
+                            <p class="text-gray-600 mb-3">
+                                访问 <a href="https://github.com" target="_blank" class="text-blue-600 hover:underline">GitHub 官网</a>，点击 "Sign up" 注册账号
+                            </p>
+                            <div class="bg-gray-100 border-2 border-dashed border-gray-300 rounded-lg p-4 text-center">
+                                <img src="https://placehold.co/600x200/e2e8f0/64748b?text=GitHub+注册页面截图" alt="GitHub注册页面" class="w-full rounded">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-plus-circle friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">创建新仓库</h4>
+                            <p class="text-gray-600 mb-3">
+                                登录后，点击右上角 "+" 号，选择 "New repository"
+                            </p>
+                            <div class="bg-gray-100 border-2 border-dashed border-gray-300 rounded-lg p-4 text-center">
+                                <img src="https://placehold.co/600x150/e2e8f0/64748b?text=New+Repository+按钮位置" alt="新建仓库" class="w-full rounded">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-file-upload friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">上传 HTML 文件</h4>
+                            <p class="text-gray-600 mb-3">
+                                在仓库页面，点击 "Add file" → "Create new file"，文件名输入 <span class="highlight-text">index.html</span>
+                            </p>
+                            <div class="bg-gray-800 text-green-400 p-4 rounded-lg font-mono text-sm">
+                                <div class="overflow-x-auto">
+                                    将 AI 生成的完整 HTML 代码粘贴到编辑框中
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mt-3">
+                                最后点击 "Commit new file" 保存
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: 阿里云 ESA Pages 部署 -->
+            <div class="step-card bg-white rounded-xl p-8 mb-8 shadow-lg">
+                <div class="flex items-start mb-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                        <span class="text-2xl font-bold text-purple-600">3</span>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">通过阿里云 ESA Pages 一键部署</h3>
+                        <p class="text-gray-600">让全世界都能看到你的网站！</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-cloud friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">登录阿里云 ESA 控制台</h4>
+                            <p class="text-gray-600 mb-3">
+                                访问 <a href="https://esa.console.aliyun.com" target="_blank" class="text-blue-600 hover:underline">阿里云 ESA 控制台</a>
+                                （需要阿里云账号，没有的话先注册）
+                            </p>
+                            <div class="bg-gray-100 border-2 border-dashed border-gray-300 rounded-lg p-4 text-center">
+                                <img src="https://placehold.co/600x200/e2e8f0/64748b?text=阿里云ESA控制台界面" alt="阿里云ESA控制台" class="w-full rounded">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-code-branch friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">导入 GitHub 仓库</h4>
+                            <p class="text-gray-600 mb-3">
+                                点击 "创建站点" → 选择 "GitHub" → 找到你刚才创建的仓库
+                            </p>
+                            <div class="bg-gray-100 border-2 border-dashed border-gray-300 rounded-lg p-4 text-center">
+                                <img src="https://placehold.co/600x150/e2e8f0/64748b?text=选择GitHub仓库" alt="选择仓库" class="w-full rounded">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-rocket friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">一键发布网站</h4>
+                            <p class="text-gray-600 mb-3">
+                                选择分支（通常是 main 或 master），点击 "创建"，等待几分钟
+                            </p>
+                            <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                                <div class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                                    <div>
+                                        <p class="font-semibold text-green-800">恭喜！你的网站已上线</p>
+                                        <p class="text-green-700 text-sm">访问控制台提供的网址，就能看到你的个人介绍网页了！</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4: 提交作品到大赛 -->
+            <div class="step-card bg-white rounded-xl p-8 shadow-lg">
+                <div class="flex items-start mb-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mr-4">
+                        <span class="text-2xl font-bold text-orange-600">4</span>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">提交作品到天池大赛</h3>
+                        <p class="text-gray-600">完成这一步，你就是正式参赛者啦！</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <i class="fas fa-trophy friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">前往天池大赛页面并报名</h4>
+                            <p class="text-gray-600 mb-3">
+                                点击下方链接，进入比赛页面并点击“报名”：
+                            </p>
+                            <a href="https://tianchi.aliyun.com/competition/entrance/532441" target="_blank" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium">
+                                <i class="fas fa-external-link-alt mr-2"></i>立即报名大赛
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-file-upload friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">点击顶部 “提交作品” 按钮</h4>
+                            <p class="text-gray-600">
+                                登录后进入比赛页，找到 “提交作品” 并点击
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-file-alt friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">准备一个 txt 文本文件</h4>
+                            <p class="text-gray-600 mb-3">
+                                文件内容只需包含以下四项（可复制模板）：
+                            </p>
+                            <div class="bg-gray-800 text-green-400 p-4 rounded-lg font-mono text-sm relative">
+                                <button class="copy-button absolute top-2 right-2 bg-blue-600 text-white px-3 py-1 rounded text-xs hover:bg-blue-700" onclick="copyToClipboard('作品名称：AI 生成的创意实验室\n作品简介：使用 AI 生成前端页面，部署于阿里云 ESA Pages，展示个人创意项目。\n项目部署 URL：https://xxxxx.aliyun-esa.net\nGitHub 仓库地址：https://github.com/xxx/my-esa-ai-page')">
+                                    <i class="fas fa-copy mr-1"></i>复制模板
+                                </button>
+                                <div class="overflow-x-auto whitespace-pre-line">
+作品名称：AI 生成的创意实验室
+作品简介：使用 AI 生成前端页面，部署于阿里云 ESA Pages，展示个人创意项目。
+项目部署 URL：https://xxxxx.aliyun-esa.net
+GitHub 仓库地址：https://github.com/xxx/my-esa-ai-page
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mt-3 text-sm">
+                                ✏️ 请将 <span class="highlight-text">xxxxx.aliyun-esa.net</span> 和 <span class="highlight-text">github.com/xxx/...</span> 替换为你自己的网址
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i class="fas fa-paper-plane friendly-icon mt-1 mr-3"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-2">上传 txt 文件并提交</h4>
+                            <p class="text-gray-600">
+                                在提交页面选择你准备好的 txt 文件，点击 “提交”
+                            </p>
+                            <div class="bg-green-50 border border-green-200 rounded-lg p-4 mt-2">
+                                <div class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                                    <div>
+                                        <p class="font-semibold text-green-800">✅ 提交成功！</p>
+                                        <p class="text-green-700 text-sm">你已正式参赛，并满足“有效作品”要求！</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rewards Section -->
+    <section class="py-12 bg-gradient-to-r from-amber-50 to-orange-50">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">🎁 别忘了额外奖励！</h2>
+                <p class="text-gray-600">完成以下动作，还能拿更多奖品！</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="reward-card p-6 rounded-xl border">
+                    <div class="flex items-start">
+                        <div class="bg-amber-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-blog text-amber-700 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-800 mb-2">发推荐帖</h3>
+                            <p class="text-gray-600 mb-2">在小红书/知乎/V2EX 发一篇推荐帖（带话题）</p>
+                            <span class="inline-block bg-green-100 text-green-800 text-sm px-2 py-1 rounded">领 10元代金券</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-card p-6 rounded-xl border">
+                    <div class="flex items-start">
+                        <div class="bg-amber-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-medal text-amber-700 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-800 mb-2">前100名提交</h3>
+                            <p class="text-gray-600 mb-2">提交有效作品，且排名前100</p>
+                            <span class="inline-block bg-blue-100 text-blue-800 text-sm px-2 py-1 rounded">再得 50元猫超卡</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-card p-6 rounded-xl border">
+                    <div class="flex items-start">
+                        <div class="bg-amber-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-fire text-amber-700 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-800 mb-2">作品获高互动</h3>
+                            <p class="text-gray-600 mb-2">GitHub Star / X.com 阅读量 / 小红书点赞量高</p>
+                            <span class="inline-block bg-purple-100 text-purple-800 text-sm px-2 py-1 rounded">冲机械键盘、无线鼠标、硬盘等人气奖</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reward-card p-6 rounded-xl border">
+                    <div class="flex items-start">
+                        <div class="bg-amber-100 p-3 rounded-lg mr-4">
+                            <i class="fas fa-user-friends text-amber-700 text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg text-gray-800 mb-2">邀请好友参赛</h3>
+                            <p class="text-gray-600 mb-2">邀请好友报名并完成作品</p>
+                            <span class="inline-block bg-red-100 text-red-800 text-sm px-2 py-1 rounded">冲击千元猫超卡</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Section -->
+    <section class="py-16 bg-gradient-to-r from-green-500 to-teal-600 text-white text-center">
+        <div class="container mx-auto px-4">
+            <div class="text-6xl mb-6">🎉</div>
+            <h2 class="text-3xl font-bold mb-4">你已经做到了！</h2>
+            <p class="text-xl text-green-100 max-w-2xl mx-auto mb-8">
+                看，创建和发布网站并没有那么难！你刚刚完成了一个很多程序员都需要学习的技能。
+                继续探索，你的创意无限！
+            </p>
+            <div class="inline-block bg-white text-green-600 px-6 py-3 rounded-full font-semibold text-lg">
+                <i class="fas fa-star mr-2"></i>你是最棒的！
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-2">手把手教程 · 零基础友好</p>
+            <p class="text-sm">有任何问题？在评论区留言，我们会尽快回复你！</p>
+        </div>
+    </footer>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                const button = event.target;
+                const originalText = button.innerHTML;
+                button.innerHTML = '<i class="fas fa-check mr-1"></i>已复制！';
+                setTimeout(() => {
+                    button.innerHTML = originalText;
+                }, 2000);
+            });
+        }
+
+        // Add smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
